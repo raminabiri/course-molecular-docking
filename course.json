@@ -294,16 +294,20 @@
           "number": 33,
           "status": "reviewed",
           "path": "phases/07-virtual-screening/L33.md",
-          "source": "new-authoring",
-          "validation": "teaching_text_reviewed; practical validation partial"
+          "source": "recovered-visible-conversation-plus-new-authoring",
+          "validation": "teaching_text_reviewed; practical validation partial",
+          "source_path": "phases/07-virtual-screening/migration/L33-source.md",
+          "source_migration_status": "visible_text_transcribed; original_images_unavailable"
         },
         {
           "id": "L34",
           "number": 34,
           "status": "reviewed",
           "path": "phases/07-virtual-screening/L34.md",
-          "source": "new-authoring",
-          "validation": "teaching_text_reviewed; practical validation partial"
+          "source": "recovered-visible-conversation-plus-new-authoring",
+          "validation": "teaching_text_reviewed; practical validation partial",
+          "source_path": "phases/07-virtual-screening/migration/L34-source.md",
+          "source_migration_status": "visible_text_transcribed; original_images_unavailable"
         },
         {
           "id": "L35",
@@ -321,7 +325,8 @@
           "source": "new-authoring",
           "validation": "teaching_text_reviewed; practical validation partial"
         }
-      ]
+      ],
+      "source_migration_status": "two_visible_lessons_transcribed; exact_export_and_original_images_pending"
     },
     {
       "id": "08",
