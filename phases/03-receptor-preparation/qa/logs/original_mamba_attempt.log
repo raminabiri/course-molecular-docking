@@ -1,0 +1,4 @@
+/bin/bash: line 42: mamba: command not found
+mamba PDBFixer exit=127
+/bin/bash: line 44: mamba: command not found
+mamba Reduce exit=127

@@ -1,0 +1,8 @@
+Defaulting to user installation because normal site-packages is not writeable
+Collecting pymol-open-source
+  Downloading pymol_open_source-3.2.0a0.post5937-cp312-cp312-manylinux_2_35_x86_64.whl.metadata (4.4 kB)
+Requirement already satisfied: numpy>=2.0 in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from pymol-open-source) (2.3.5)
+Downloading pymol_open_source-3.2.0a0.post5937-cp312-cp312-manylinux_2_35_x86_64.whl (31.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 31.8/31.8 MB 5.9 MB/s  0:00:05
+Installing collected packages: pymol-open-source
+Successfully installed pymol-open-source-3.2.0a0.post5937

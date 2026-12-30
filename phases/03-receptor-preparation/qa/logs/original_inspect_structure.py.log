@@ -1,0 +1,67 @@
+STRUCTURE INFORMATION
+PDB: 6XG5
+Method: X-RAY DIFFRACTION
+Resolution: 1.9000
+R-work: 0.2362
+R-free: 0.2625
+
+SHA256:
+cfd594bfbb9df0bf56673ccc7c74369744dade11ba85cdbab2a24e70afed8595
+
+ENTITIES
+1 polymer Dihydrofolate reductase
+2 non-polymer NADPH DIHYDRO-NICOTINAMIDE-ADENINE-DINUCLEOTIDE PHOSPHATE
+3 non-polymer GLYCEROL
+4 non-polymer TRIMETHOPRIM
+5 non-polymer CHLORIDE ION
+6 water water
+
+STRUCTURAL ASYMMETRIC UNITS
+A 1
+B 2
+C 3
+D 4
+E 5
+F 6
+
+TOTAL ATOM RECORDS: 1543
+
+ATOM RECORDS BY STRUCTURAL UNIT
+('ATOM', 'A', 'A', '1', '1') 1332
+('HETATM', 'B', 'A', '2', '1') 48
+('HETATM', 'C', 'A', '3', '1') 6
+('HETATM', 'D', 'A', '4', '1') 21
+('HETATM', 'E', 'A', '5', '1') 1
+('HETATM', 'F', 'A', '6', '1') 135
+
+NONPOLYMER AND WATER ATOMS
+('CL', 'E', 'A', '1') 1
+('GOL', 'C', 'A', '1') 6
+('HOH', 'F', 'A', '1') 135
+('NDP', 'B', 'A', '1') 48
+('TOP', 'D', 'A', '1') 21
+
+ELEMENT COUNTS
+Counter({'C': 881, 'O': 407, 'N': 243, 'S': 8, 'P': 3, 'CL': 1})
+
+ALTERNATE LOCATIONS
+Counter({'.': 1413, 'A': 65, 'B': 65})
+
+OCCUPANCY DISTRIBUTION
+Counter({'1.00': 1412, '0.50': 131})
+
+UNOBSERVED OR ZERO-OCCUPANCY RESIDUES
+('A', 'HIS', '160', '?', '1')
+('A', 'HIS', '161', '?', '1')
+('A', 'HIS', '162', '?', '1')
+('A', 'HIS', '163', '?', '1')
+('A', 'HIS', '164', '?', '1')
+('A', 'HIS', '165', '?', '1')
+
+UNOBSERVED OR ZERO-OCCUPANCY ATOMS
+Category absent or fields incomplete
+
+ASSEMBLY INFORMATION
+('1', 'monomeric')
+
+ANALYSIS FINISHED

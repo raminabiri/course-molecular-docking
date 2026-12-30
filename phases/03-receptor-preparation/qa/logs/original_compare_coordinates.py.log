@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/ac6fd2a39058/phase03_QA/original/compare_coordinates.py", line 43, in <module>
+    a = get_protein_atoms(
+        ^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/ac6fd2a39058/phase03_QA/original/compare_coordinates.py", line 9, in get_protein_atoms
+    structure = parser.get_structure(
+                ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/agent/.local/lib/python3.12/site-packages/Bio/PDB/PDBParser.py", line 85, in get_structure
+    with as_handle(file) as handle:
+         ^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/home/agent/.local/lib/python3.12/site-packages/Bio/File.py", line 72, in as_handle
+    with open(handleish, mode, **kwargs) as fp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'dhfr_with_nadph.pdb'

@@ -1,0 +1,23 @@
+Defaulting to user installation because normal site-packages is not writeable
+Collecting pdbfixer
+  Downloading pdbfixer-1.12.0.tar.gz (665 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 665.9/665.9 kB 5.4 MB/s  0:00:00
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: numpy in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from pdbfixer) (2.3.5)
+Collecting openmm>=8.2 (from pdbfixer)
+  Using cached openmm-8.6.1-cp312-cp312-manylinux_2_34_x86_64.whl.metadata (1.4 kB)
+Using cached openmm-8.6.1-cp312-cp312-manylinux_2_34_x86_64.whl (14.4 MB)
+Building wheels for collected packages: pdbfixer
+  Building wheel for pdbfixer (pyproject.toml): started
+  Building wheel for pdbfixer (pyproject.toml): finished with status 'done'
+  Created wheel for pdbfixer: filename=pdbfixer-1.12.0-py3-none-any.whl size=681766 sha256=aa14bbe253c0ebba4ac0c17fe02a6d589cc458c7a3bdd3ff06e75590a2a668d5
+  Stored in directory: /home/agent/.cache/pip/wheels/79/ec/63/2ad240b7fac835f490bd1ecb748da87c99ae65618770c73a98
+Successfully built pdbfixer
+Installing collected packages: openmm, pdbfixer
+
+Successfully installed openmm-8.6.1 pdbfixer-1.12.0

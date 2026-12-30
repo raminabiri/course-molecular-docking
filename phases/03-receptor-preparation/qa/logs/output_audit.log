@@ -1,0 +1,13 @@
+pocket counts [(4, 12), (5, 17), (6, 22)]
+ resi  distance_to_ligand  distance_to_protein  occupancy  bfactor
+  415            2.580521             2.692464        1.0    14.70
+  452            3.079257             2.819212        1.0     8.95
+  497            3.291908             3.485998        1.0    28.40
+  465            3.420891             2.897518        1.0    28.38
+HO2N nearest heavy: O2D 0.9904857394228362
+H71N nearest heavy: N7N 1.0303911878505176
+H72N nearest heavy: N7N 1.0297868711534455
+H61A nearest heavy: N6A 1.0298402788782346
+H62A nearest heavy: N6A 1.0299150450401224
+HO3A nearest heavy: O3B 0.9902873320405555
+HO3N nearest heavy: O3D 0.9901843262746566

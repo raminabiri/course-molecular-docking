@@ -1,0 +1,11 @@
+Defaulting to user installation because normal site-packages is not writeable
+Collecting vina
+  Downloading vina-1.2.7-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (3.1 kB)
+Requirement already satisfied: numpy>=1.18 in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from vina) (2.3.5)
+Requirement already satisfied: setuptools>=50.3 in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from vina) (84.2.1)
+Requirement already satisfied: wheel in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from vina) (0.48.0)
+Requirement already satisfied: packaging in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from vina) (26.4)
+Downloading vina-1.2.7-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (6.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.9/6.9 MB 3.2 MB/s  0:00:02
+Installing collected packages: vina
+Successfully installed vina-1.2.7

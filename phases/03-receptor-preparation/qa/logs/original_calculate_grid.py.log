@@ -1,0 +1,16 @@
+Heavy atoms: 21
+Geometric centroid: [-8.0457619  28.26204762 17.29004762]
+Bounding-box center: [-7.3195 28.499  18.303 ]
+Ligand dimensions: [6.629 8.642 6.408]
+Grid dimensions: [16.629 18.642 16.408]
+Grid volume: 5086.444197744
+
+VINA GRID CONFIGURATION
+
+center_x = -7.319
+center_y = 28.499
+center_z = 18.303
+size_x = 16.629
+size_y = 18.642
+size_z = 16.408
+

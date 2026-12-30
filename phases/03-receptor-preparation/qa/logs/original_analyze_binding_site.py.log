@@ -1,0 +1,53 @@
+Protein heavy-atom records: 1332
+Ligand heavy-atom records: 21
+Pocket residues within 6 A: 22
+Water atom records: 135
+Alternate atom records: 130
+
+NEAREST PROTEIN RESIDUES
+label_chain auth_chain residue resi icode  min_distance  mean_bfactor  min_occupancy  atom_records
+          A          A     ASP   27     ?      2.711873     13.147500            1.0             8
+          A          A     ILE    5     ?      2.799811     15.266250            1.0             8
+          A          A     ILE   94     ?      2.850400     16.080000            1.0             8
+          A          A     SER   49     ?      3.335007     22.155000            1.0             6
+          A          A     TYR  100     ?      3.346485     20.288333            1.0            12
+          A          A     PHE   31     ?      3.403010     15.913636            1.0            11
+          A          A     ALA    6     ?      3.453443     13.114000            1.0             5
+          A          A     MET   20     ?      3.501172     17.340000            0.5            16
+          A          A     ILE   50     ?      3.593887     21.262500            1.0             8
+          A          A     ALA    7     ?      3.640637     12.296000            1.0             5
+          A          A     THR  113     ?      3.792871     13.610000            1.0             7
+          A          A     LEU   28     ?      3.814255     15.418750            1.0             8
+          A          A     LEU   54     ?      4.124068     24.503750            1.0             8
+          A          A     TRP   30     ?      4.304930     18.218571            1.0            14
+          A          A     GLY   95     ?      4.598896     16.702500            1.0             4
+          A          A     THR   46     ?      4.779259     18.500000            1.0             7
+          A          A     VAL   93     ?      4.986261     21.334286            1.0             7
+          A          A     ALA   19     ?      5.039380     21.860000            1.0             5
+          A          A     ASN   18     ?      5.217285     25.272500            1.0             8
+          A          A     TYR  111     ?      5.251347     22.082500            1.0            12
+
+NEAREST NONPROTEIN COMPONENTS
+label_chain auth_chain residue resi icode  min_distance  mean_bfactor  min_occupancy  atom_records
+          D          A     TOP  303     ?      0.000000     12.763333            1.0            21
+          F          A     HOH  415     ?      2.580521     14.700000            1.0             1
+          F          A     HOH  452     ?      3.079257      8.950000            1.0             1
+          F          A     HOH  497     ?      3.291908     28.400000            1.0             1
+          F          A     HOH  465     ?      3.420891     28.380000            1.0             1
+          B          A     NDP  301     ?      3.490349     22.965833            1.0            48
+          F          A     HOH  477     ?      3.816346     18.200000            1.0             1
+          F          A     HOH  478     ?      3.923782     21.780000            1.0             1
+          F          A     HOH  530     ?      3.995419     23.990000            1.0             1
+          F          A     HOH  404     ?      4.397871     37.690000            1.0             1
+          F          A     HOH  480     ?      4.427389     19.540000            1.0             1
+          F          A     HOH  410     ?      4.517230     14.680000            1.0             1
+          F          A     HOH  481     ?      5.271775     16.340000            1.0             1
+          F          A     HOH  496     ?      5.289115     37.170000            1.0             1
+          F          A     HOH  403     ?      5.759630     14.470000            1.0             1
+          F          A     HOH  524     ?      6.767982     24.750000            1.0             1
+          F          A     HOH  528     ?      7.203425     23.500000            1.0             1
+          F          A     HOH  446     ?      7.670305     18.570000            1.0             1
+          F          A     HOH  419     ?      7.941729     31.020000            1.0             1
+          F          A     HOH  418     ?      8.326660     23.040000            1.0             1
+
+Reports saved to: /workspace/scratch/ac6fd2a39058/phase03_QA/home/MolecularDockingMaster/Phase3/02_StructuralAnalysis

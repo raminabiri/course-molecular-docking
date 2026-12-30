@@ -1,0 +1,9 @@
+Identical protein PDBQT records: 1531
+NDP heavy count: 48 RMSD: 0.0 max: 0.0
+NDP charge sum: -4.0
+NDP atom types: Counter({'OA': 17, 'C': 16, 'HD': 7, 'A': 5, 'N': 4, 'P': 3, 'NA': 3})
+Verified terminal O/OXT label exchange; both coordinates preserved
+Crystal protein heavy atoms: 1267 RMSD: 0.0 max: 0.0
+Added heavy: [('A', '159', 'ARG', 'OXT')]
+dhfr_with_nadph Vina score-only: [-7.782, -10.511, 0.0, 0.0, 0.0, -0.166, 2.73, -0.166]
+dhfr_without_nadph Vina score-only: [-6.64, -8.969, 0.0, 0.0, 0.0, -0.166, 2.329, -0.166]

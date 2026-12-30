@@ -1,0 +1,9 @@
+Defaulting to user installation because normal site-packages is not writeable
+Collecting rdkit
+  Downloading rdkit-2026.9.3-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (3.9 kB)
+Requirement already satisfied: numpy in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from rdkit) (2.3.5)
+Requirement already satisfied: Pillow in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from rdkit) (13.0.0)
+Downloading rdkit-2026.9.3-cp312-cp312-manylinux_2_28_x86_64.whl (29.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 29.7/29.7 MB 5.8 MB/s  0:00:05
+Installing collected packages: rdkit
+Successfully installed rdkit-2026.9.3

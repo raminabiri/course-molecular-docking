@@ -1,0 +1,117 @@
+TITLE     X-ray structure of Escherichia coli dihydrofolate reductase in complex with trimethoprim
+ ExecutiveLoad-Detail: Detected mmCIF
+ CmdLoad: "/workspace/scratch/ac6fd2a39058/phase03_QA/home/MolecularDockingMaster/Phase3/01_OriginalStructure/6XG5.cif" loaded as "complex".
+ Warning: 'protein' may become a reserved selection keyword in the future
+ Selector: selection "protein" defined with 1338 atoms.
+ Selector: selection "tmp" defined with 21 atoms.
+ Selector: selection "nadph" defined with 48 atoms.
+ Selector: selection "glycerol" defined with 6 atoms.
+ Selector: selection "chloride" defined with 1 atoms.
+ Selector: selection "waters" defined with 135 atoms.
+ Executive: Colored 1338 atoms.
+ Executive: Colored 21 atoms.
+ Executive: Colored 48 atoms.
+ Executive: Colored 6 atoms.
+ Executive: Colored 1 atom.
+ Executive: Colored 135 atoms.
+ Selector: selection "pocket4" defined with 102 atoms.
+ Selector: selection "pocket5" defined with 142 atoms.
+ Selector: selection "pocket6" defined with 197 atoms.
+ Label: labelled 18 atoms.
+ Iterate: iterated over 18 atoms.
+ Executive: object "polar_contacts" created.
+ Setting: dash_color set to yellow.
+ Setting: dash_width set to 2.00000.
+ Selector: selection "water3" defined with 1 atoms.
+ Selector: selection "water4" defined with 7 atoms.
+ Selector: selection "water5" defined with 10 atoms.
+ Setting: sphere_scale set for 7 atoms in object "complex".
+ Selector: selection "bridge_candidates" defined with 4 atoms.
+ Selector: selection "nadph_near_tmp" defined with 5 atoms.
+ Executive: object "tmp_nadph_contacts" created.
+ Selector: selection "gol_near_tmp" defined with 0 atoms.
+ Selector: selection "cl_near_tmp" defined with 0 atoms.
+PyMOL>load ~/MolecularDockingMaster/Phase3/01_OriginalStructure/6XG5.cif, complex
+PyMOL>select protein, complex and polymer.protein
+PyMOL>select tmp, complex and resn TOP
+PyMOL>select nadph, complex and resn NDP
+PyMOL>select glycerol, complex and resn GOL
+PyMOL>select chloride, complex and resn CL
+PyMOL>select waters, complex and solvent
+PyMOL>count_atoms protein
+ count_atoms: 1338 atoms
+PyMOL>count_atoms tmp
+ count_atoms: 21 atoms
+PyMOL>count_atoms nadph
+ count_atoms: 48 atoms
+PyMOL>count_atoms glycerol
+ count_atoms: 6 atoms
+PyMOL>count_atoms chloride
+ count_atoms: 1 atoms
+PyMOL>count_atoms waters
+ count_atoms: 135 atoms
+PyMOL>hide everything
+PyMOL>show cartoon, protein
+PyMOL>show sticks, tmp or nadph
+PyMOL>show spheres, chloride
+PyMOL>show sticks, glycerol
+PyMOL>show spheres, waters
+PyMOL>color gray70, protein
+PyMOL>color green, tmp
+PyMOL>color orange, nadph
+PyMOL>color cyan, glycerol
+PyMOL>color yellow, chloride
+PyMOL>color red, waters
+PyMOL>zoom tmp, 10
+PyMOL>save ~/MolecularDockingMaster/Phase3/03_ReferenceLigand/trimethoprim_crystal.pdb, tmp
+ Save: wrote "/workspace/scratch/ac6fd2a39058/phase03_QA/home/MolecularDockingMaster/Phase3/03_ReferenceLigand/trimethoprim_crystal.pdb".
+PyMOL>save ~/MolecularDockingMaster/Phase3/03_ReferenceLigand/nadph_crystal.pdb, nadph
+ Save: wrote "/workspace/scratch/ac6fd2a39058/phase03_QA/home/MolecularDockingMaster/Phase3/03_ReferenceLigand/nadph_crystal.pdb".
+PyMOL>select pocket4, byres (protein within 4.0 of tmp)
+PyMOL>select pocket5, byres (protein within 5.0 of tmp)
+PyMOL>select pocket6, byres (protein within 6.0 of tmp)
+PyMOL>show sticks, pocket5
+PyMOL>label pocket5 and name CA, "%s%s" % (resn,resi)
+PyMOL>zoom tmp, 8
+PyMOL>iterate pocket5 and name CA, print(chain, resn, resi)
+A ILE 5
+A ALA 6
+A ALA 7
+A MET 20
+A MET 20
+A ASP 27
+A LEU 28
+A TRP 30
+A PHE 31
+A THR 46
+A SER 49
+A ILE 50
+A LEU 54
+A VAL 93
+A ILE 94
+A GLY 95
+A TYR 100
+A THR 113
+PyMOL>distance polar_contacts, tmp, pocket5, 3.6, mode=2
+PyMOL>set dash_color, yellow
+PyMOL>set dash_width, 2
+PyMOL>hide labels, polar_contacts
+PyMOL>select water3, byres (waters within 3.0 of tmp)
+PyMOL>select water4, byres (waters within 4.0 of tmp)
+PyMOL>select water5, byres (waters within 5.0 of tmp)
+PyMOL>show spheres, water4
+PyMOL>set sphere_scale, 0.25, water4
+PyMOL>select bridge_candidates, byres ((waters within 3.5 of tmp) and (waters within 3.5 of protein))
+PyMOL>count_atoms bridge_candidates
+ count_atoms: 4 atoms
+PyMOL>select nadph_near_tmp, nadph within 4.0 of tmp
+PyMOL>show sticks, nadph_near_tmp
+PyMOL>distance tmp_nadph_contacts, tmp, nadph, 4.0, mode=0
+PyMOL>select gol_near_tmp, glycerol within 5.0 of tmp
+PyMOL>select cl_near_tmp, chloride within 5.0 of tmp
+PyMOL>count_atoms gol_near_tmp
+ count_atoms: 0 atoms
+PyMOL>count_atoms cl_near_tmp
+ count_atoms: 0 atoms
+PyMOL>save ~/MolecularDockingMaster/Phase3/02_StructuralAnalysis/complex_for_pka.pdb, complex
+ Save: wrote "/workspace/scratch/ac6fd2a39058/phase03_QA/home/MolecularDockingMaster/Phase3/02_StructuralAnalysis/complex_for_pka.pdb".

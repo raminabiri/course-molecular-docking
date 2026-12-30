@@ -1,0 +1,16 @@
+ CmdLoad: "" loaded as "prepared".
+ Selector: selection "common_protein" defined with 1267 atoms.
+ Selector: selection "common_nadph" defined with 48 atoms.
+ Selector: found 1315 atoms.
+ Executive: object "receptor_A" created.
+ Selector: found 1267 atoms.
+ Executive: object "receptor_B" created.
+PyMOL>load prepared_common.pdb, prepared
+PyMOL>select common_protein, prepared and polymer.protein
+PyMOL>select common_nadph, prepared and resn NDP
+PyMOL>create receptor_A, common_protein or common_nadph
+PyMOL>create receptor_B, common_protein
+PyMOL>save dhfr_with_nadph.pdb, receptor_A
+ Save: wrote "dhfr_with_nadph.pdb".
+PyMOL>save dhfr_without_nadph.pdb, receptor_B
+ Save: wrote "dhfr_without_nadph.pdb".

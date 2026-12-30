@@ -1,0 +1,10 @@
+Identical protein PDBQT records: 1531
+NDP heavy count: 48 RMSD: 0.0 max: 0.0
+NDP charge sum: -4.0
+NDP atom types: Counter({'OA': 17, 'C': 16, 'HD': 7, 'A': 5, 'N': 4, 'P': 3, 'NA': 3})
+Crystal protein heavy atoms: 1267 RMSD: 0.07176535363694758 max: 2.5544837051741
+Traceback (most recent call last):
+  File "/workspace/scratch/ac6fd2a39058/phase03_QA/corrected/validate_pair.py", line 39, in <module>
+    assert delta.max()<=0.001
+           ^^^^^^^^^^^^^^^^^^
+AssertionError

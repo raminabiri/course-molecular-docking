@@ -1,0 +1,8 @@
+Defaulting to user installation because normal site-packages is not writeable
+Collecting openmm
+  Downloading openmm-8.6.1-cp312-cp312-manylinux_2_34_x86_64.whl.metadata (1.4 kB)
+Requirement already satisfied: numpy in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from openmm) (2.3.5)
+Downloading openmm-8.6.1-cp312-cp312-manylinux_2_34_x86_64.whl (14.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.4/14.4 MB 4.9 MB/s  0:00:03
+Installing collected packages: openmm
+Successfully installed openmm-8.6.1
