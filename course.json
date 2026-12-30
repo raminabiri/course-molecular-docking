@@ -287,31 +287,39 @@
       "last": 36,
       "scope": "کتابخانه ترکیبات، کیفیت داده، مدیریت خروجی و تفسیر نتایج",
       "directory": "phases/07-virtual-screening",
-      "status": "awaiting_source",
+      "status": "new_lessons_authored_practical_partial",
       "lessons": [
         {
           "id": "L33",
           "number": 33,
-          "status": "awaiting_source",
-          "path": null
+          "status": "reviewed",
+          "path": "phases/07-virtual-screening/L33.md",
+          "source": "new-authoring",
+          "validation": "teaching_text_reviewed; practical validation partial"
         },
         {
           "id": "L34",
           "number": 34,
-          "status": "awaiting_source",
-          "path": null
+          "status": "reviewed",
+          "path": "phases/07-virtual-screening/L34.md",
+          "source": "new-authoring",
+          "validation": "teaching_text_reviewed; practical validation partial"
         },
         {
           "id": "L35",
           "number": 35,
-          "status": "awaiting_source",
-          "path": null
+          "status": "reviewed",
+          "path": "phases/07-virtual-screening/L35.md",
+          "source": "new-authoring",
+          "validation": "teaching_text_reviewed; practical validation partial"
         },
         {
           "id": "L36",
           "number": 36,
-          "status": "awaiting_source",
-          "path": null
+          "status": "reviewed",
+          "path": "phases/07-virtual-screening/L36.md",
+          "source": "new-authoring",
+          "validation": "teaching_text_reviewed; practical validation partial"
         }
       ]
     },
@@ -395,5 +403,6 @@
         }
       ]
     }
-  ]
+  ],
+  "authored_lesson_count": 4
 }
