@@ -1,0 +1,10 @@
+id,source,smiles,status,reason,duplicate_of,smiles_std,charge,mw,logp,hbd,hba,similarity,rdkit
+TMP,PubChem CID 5578,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC,accepted,,,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC,0,290.323,1.258,2,7,1.0,2026.09.3
+ETOH,educational,CCO,accepted,,,CCO,0,46.069,-0.001,1,1,0.052632,2026.09.3
+ETOH_DUP,educational,OCC,duplicate,,ETOH,CCO,0,46.069,-0.001,1,1,0.052632,2026.09.3
+ACETIC,educational,CC(=O)O,accepted,,,CC(=O)O,0,60.052,0.091,1,1,0.025,2026.09.3
+ACETATE,educational,CC(=O)[O-].[Na+],review,multiple fragments: review required,,,,,,,,,2026.09.3
+CAFFEINE,educational,Cn1c(=O)c2c(ncn2C)n(C)c1=O,accepted,,,Cn1c(=O)c2c(ncn2C)n(C)c1=O,0,194.194,-1.029,0,3,0.092593,2026.09.3
+BENZAMIDE,educational,NC(=O)c1ccccc1,accepted,,,NC(=O)c1ccccc1,0,121.139,0.786,1,1,0.06383,2026.09.3
+GLYCEROL,educational,OCC(O)CO,accepted,,,OCC(O)CO,0,92.094,-1.668,3,3,0.02381,2026.09.3
+INVALID,educational,C1,review,invalid or empty SMILES,,,,,,,,,2026.09.3

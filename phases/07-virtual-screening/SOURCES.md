@@ -14,3 +14,5 @@
 آخرین نسخه سازگار با هر OS/GPU ممکن است متفاوت باشد. کتابخانه‌های Python محیط آزمون با دستور import بررسی شده‌اند و فقط ابزارهای در دسترس استفاده شده‌اند. در محیط آزمون RDKit و فایل اجرایی Vina، GNINA و Open Babel موجود نبودند. منابع داده ساختاری [6XG5](https://www.rcsb.org/structure/6XG5)، [4KM2](https://www.rcsb.org/structure/4KM2)، [Trimethoprim CID 5578](https://pubchem.ncbi.nlm.nih.gov/compound/5578). عنوان و شناسه‌ها کنترل شدند؛ مختصات یا داده زیست‌فعالی دانلود و تحلیل نشدند.
 
 </div>
+
+آزمون بعدی: RDKit 2026.09.3، Vina 1.2.7 و Meeko 0.9.0 نصب و اجرا شدند. [QA](QA.md)

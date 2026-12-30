@@ -287,7 +287,7 @@
       "last": 36,
       "scope": "کتابخانه ترکیبات، کیفیت داده، مدیریت خروجی و تفسیر نتایج",
       "directory": "phases/07-virtual-screening",
-      "status": "new_lessons_authored_practical_partial",
+      "status": "educational_pipeline_tested_dhfr_validation_pending",
       "lessons": [
         {
           "id": "L33",

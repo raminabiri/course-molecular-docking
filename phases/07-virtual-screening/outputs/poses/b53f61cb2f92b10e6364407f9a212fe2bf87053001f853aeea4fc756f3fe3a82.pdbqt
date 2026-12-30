@@ -1,0 +1,57 @@
+MODEL 1
+REMARK VINA RESULT:    -2.573      0.000      0.000
+REMARK INTER + INTRA:          -2.649
+REMARK INTER:                  -2.649
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK SMILES CCO
+REMARK SMILES IDX 1 1 2 2 3 3
+REMARK H PARENT 3 4
+ROOT
+ATOM      1  C   UNL     1      17.121  54.980  11.588  1.00  0.00    +0.034 C 
+ATOM      2  C   UNL     1      16.855  55.673  10.268  1.00  0.00    +0.152 C 
+ENDROOT
+BRANCH   2   3
+ATOM      3  O   UNL     1      16.528  54.715   9.273  1.00  0.00    -0.397 OA
+ATOM      4  H   UNL     1      17.362  54.336   8.946  1.00  0.00    +0.210 HD
+ENDBRANCH   2   3
+TORSDOF 1
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -2.285     14.090     14.508
+REMARK INTER + INTRA:          -2.352
+REMARK INTER:                  -2.352
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK SMILES CCO
+REMARK SMILES IDX 1 1 2 2 3 3
+REMARK H PARENT 3 4
+ROOT
+ATOM      1  C   UNL     1      21.254  53.536  24.941  1.00  0.00    +0.034 C 
+ATOM      2  C   UNL     1      21.150  54.278  23.625  1.00  0.00    +0.152 C 
+ENDROOT
+BRANCH   2   3
+ATOM      3  O   UNL     1      21.183  55.678  23.853  1.00  0.00    -0.397 OA
+ATOM      4  H   UNL     1      21.825  56.062  23.231  1.00  0.00    +0.210 HD
+ENDBRANCH   2   3
+TORSDOF 1
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -2.169      6.617      6.636
+REMARK INTER + INTRA:          -2.233
+REMARK INTER:                  -2.233
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK SMILES CCO
+REMARK SMILES IDX 1 1 2 2 3 3
+REMARK H PARENT 3 4
+ROOT
+ATOM      1  C   UNL     1      15.235  59.637  13.263  1.00  0.00    +0.034 C 
+ATOM      2  C   UNL     1      13.805  59.987  13.616  1.00  0.00    +0.152 C 
+ENDROOT
+BRANCH   2   3
+ATOM      3  O   UNL     1      13.417  61.177  12.945  1.00  0.00    -0.397 OA
+ATOM      4  H   UNL     1      13.115  60.926  12.055  1.00  0.00    +0.210 HD
+ENDBRANCH   2   3
+TORSDOF 1
+ENDMDL
