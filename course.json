@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "course_id": "molecular-docking",
+  "title": "Molecular Docking Master Course",
+  "language": "fa",
+  "direction": "rtl",
+  "curriculum_status": "provisional_from_recovered_outline",
+  "planned_lesson_count": 45,
+  "imported_lesson_count": 0,
+  "phases": [
+    {
+      "id": "01",
+      "slug": "fundamentals",
+      "title": "Fundamentals and Molecular Recognition",
+      "title_fa": "مبانی نظری و شناسایی مولکولی",
+      "first": 1,
+      "last": 6,
+      "scope": "ساختار، نیروهای بین‌مولکولی، ترمودینامیک اتصال، محدودیت‌های مدل",
+      "directory": "phases/01-fundamentals",
+      "status": "awaiting_source",
+      "lessons": [
+        {
+          "id": "L01",
+          "number": 1,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L02",
+          "number": 2,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L03",
+          "number": 3,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L04",
+          "number": 4,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L05",
+          "number": 5,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L06",
+          "number": 6,
+          "status": "awaiting_source",
+          "path": null
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "slug": "ligand-preparation",
+      "title": "Ligand Preparation and Computational Chemistry",
+      "title_fa": "آماده‌سازی لیگاند و شیمی محاسباتی",
+      "first": 7,
+      "last": 11,
+      "scope": "فرمت‌های مولکولی، هویت شیمیایی، SMILES/InChI، پروتوناسیون، ساختار سه‌بعدی و بهینه‌سازی",
+      "directory": "phases/02-ligand-preparation",
+      "status": "awaiting_source",
+      "lessons": [
+        {
+          "id": "L07",
+          "number": 7,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L08",
+          "number": 8,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L09",
+          "number": 9,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L10",
+          "number": 10,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L11",
+          "number": 11,
+          "status": "awaiting_source",
+          "path": null
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "slug": "receptor-preparation",
+      "title": "Protein Receptor Preparation",
+      "title_fa": "آماده‌سازی گیرنده پروتئینی",
+      "first": 12,
+      "last": 16,
+      "scope": "خواندن ساختار بلوری، زنجیره‌ها، اجزای غیرپروتئینی، کوفاکتورها، نقص ساختاری و آماده‌سازی",
+      "directory": "phases/03-receptor-preparation",
+      "status": "awaiting_source",
+      "lessons": [
+        {
+          "id": "L12",
+          "number": 12,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L13",
+          "number": 13,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L14",
+          "number": 14,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L15",
+          "number": 15,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L16",
+          "number": 16,
+          "status": "awaiting_source",
+          "path": null
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "slug": "docking-algorithms",
+      "title": "Molecular Docking Algorithms and Practical Execution",
+      "title_fa": "الگوریتم‌ها و اجرای داکینگ",
+      "first": 17,
+      "last": 22,
+      "scope": "فضای جست‌وجو، Grid Box، امتیازدهی، Vina، مقایسه موتورهای دیگر",
+      "directory": "phases/04-docking-algorithms",
+      "status": "awaiting_source",
+      "lessons": [
+        {
+          "id": "L17",
+          "number": 17,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L18",
+          "number": 18,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L19",
+          "number": 19,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L20",
+          "number": 20,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L21",
+          "number": 21,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L22",
+          "number": 22,
+          "status": "awaiting_source",
+          "path": null
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "slug": "results-validation",
+      "title": "Docking Results Analysis, Molecular Interactions and Validation",
+      "title_fa": "تحلیل و اعتبارسنجی نتیجه",
+      "first": 23,
+      "last": 27,
+      "scope": "رتبه‌بندی Pose، برهم‌کنش‌ها، RMSD، بازداکینگ، تفسیر محدودیت‌ها",
+      "directory": "phases/05-results-validation",
+      "status": "awaiting_source",
+      "lessons": [
+        {
+          "id": "L23",
+          "number": 23,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L24",
+          "number": 24,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L25",
+          "number": 25,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L26",
+          "number": 26,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L27",
+          "number": 27,
+          "status": "awaiting_source",
+          "path": null
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "slug": "advanced-ai-docking",
+      "title": "Advanced Molecular Docking, Flexible Receptors and AI-based Docking",
+      "title_fa": "داکینگ پیشرفته و هوش مصنوعی",
+      "first": 28,
+      "last": 32,
+      "scope": "انعطاف‌پذیری گیرنده، Ensemble، Induced Fit و روش‌های یادگیری ماشین",
+      "directory": "phases/06-advanced-ai-docking",
+      "status": "awaiting_source",
+      "lessons": [
+        {
+          "id": "L28",
+          "number": 28,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L29",
+          "number": 29,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L30",
+          "number": 30,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L31",
+          "number": 31,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L32",
+          "number": 32,
+          "status": "awaiting_source",
+          "path": null
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "slug": "virtual-screening",
+      "title": "Virtual Screening and High-throughput Molecular Docking",
+      "title_fa": "غربالگری مجازی",
+      "first": 33,
+      "last": 36,
+      "scope": "کتابخانه ترکیبات، کیفیت داده، مدیریت خروجی و تفسیر نتایج",
+      "directory": "phases/07-virtual-screening",
+      "status": "awaiting_source",
+      "lessons": [
+        {
+          "id": "L33",
+          "number": 33,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L34",
+          "number": 34,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L35",
+          "number": 35,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L36",
+          "number": 36,
+          "status": "awaiting_source",
+          "path": null
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "slug": "rna-dna-aptamer",
+      "title": "RNA, DNA and Aptamer Molecular Docking",
+      "title_fa": "داکینگ اسیدهای نوکلئیک و آپتامر",
+      "first": 37,
+      "last": 40,
+      "scope": "سه پروژه مستقل: لیگاند کوچک–RNA، لیگاند کوچک–آپتامر، آپتامر–پروتئین",
+      "directory": "phases/08-rna-dna-aptamer",
+      "status": "awaiting_source",
+      "lessons": [
+        {
+          "id": "L37",
+          "number": 37,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L38",
+          "number": 38,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L39",
+          "number": 39,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L40",
+          "number": 40,
+          "status": "awaiting_source",
+          "path": null
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "slug": "engine-development",
+      "title": "Molecular Docking Engine Development and MolAnimator Integration",
+      "title_fa": "توسعه موتور داکینگ و MolAnimator",
+      "first": 41,
+      "last": 45,
+      "scope": "معماری ماژولار، آداپتورها، آزمون، اعتبارسنجی و بازتولیدپذیری",
+      "directory": "phases/09-engine-development",
+      "status": "awaiting_source",
+      "lessons": [
+        {
+          "id": "L41",
+          "number": 41,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L42",
+          "number": 42,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L43",
+          "number": 43,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L44",
+          "number": 44,
+          "status": "awaiting_source",
+          "path": null
+        },
+        {
+          "id": "L45",
+          "number": 45,
+          "status": "awaiting_source",
+          "path": null
+        }
+      ]
+    }
+  ]
+}

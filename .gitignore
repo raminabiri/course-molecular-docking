@@ -1,0 +1,7 @@
+# Private exports and local environments
+/raw-private/
+/conversations.json
+/chat.html
+/.env
+/.venv/
+__pycache__/
