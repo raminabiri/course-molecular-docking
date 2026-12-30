@@ -1,0 +1,3 @@
+numpy
+rdkit
+# Optional for full analysis: meeko, scipy, pandas, matplotlib, prolif, MDAnalysis, PLIP, vina
