@@ -1,0 +1,15 @@
+name: phase08-docking
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - biopython
+  - gemmi
+  - rdkit
+  - openbabel
+  - pytest
+# rDock/RxDock, RLDOCK, HADDOCK3, Meeko, Vina and GROMACS require
+# separately version-locked installation and validation on the target host.
